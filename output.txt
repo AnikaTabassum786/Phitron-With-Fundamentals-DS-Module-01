@@ -1,6 +1,3 @@
-hello
-hello
-hello
-hello
-hello
-hello
+45
+-----------
+45
